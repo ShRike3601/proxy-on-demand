@@ -7,7 +7,7 @@ python-dateutil==2.9.0.post0
 urllib3==2.8.0
 six==1.17.0
 pywebview==6.2.1
-bottle==0.13.4
+bottle==0.13.5
 proxy_tools==0.1.0
 pythonnet==3.2.1
 clr_loader==0.3.1
